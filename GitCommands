@@ -1,0 +1,26 @@
+Git is a powerful version control system that helps developers track code changes and collaborate efficiently on shared projects.
+Records every change, making it easy to track bugs and roll back updates.
+Enables multiple developers to work together without overwriting code.
+Provides essential commands and setup steps to get started with Git and GitHub.
+
+1) To check version - git --version
+2) Initialise the repository - git init
+3) Cloning the repsoitory - git clone <copied_url>
+4) Check status - git status
+5) Adding Files to Staging Area - git add <file_name> , git add .
+6) Committing Changes - git status, git commit -m "Your commit message"
+7) Pushing Changes to Github - git push origin <branch_name> 
+8) Merging the branch - git merge <branch_name>
+9) commit the changes - git commit -m "Merged <branch_name> into <current_branch>"
+10) To delete a local branch: - git branch -d <branch_name>
+11) force delete - git branch -D <branch_name>
+12) What does the git status command primarily show? - The state of the working directory and staging area
+13) git push - To upload local commits to a remote repository
+14) Why do you need to run git init before pushing a branch to a remote repository? - To convert the current folder into a Git repository
+15) Which command is used to push your local branch changes to the remote repository?- 
+git push origin <branch-name>
+16) What is true about Git Merge?- 
+It combines changes from one branch into another
+17) What does Git Fork do?- Creates a personal copy under your GitHub account
+18) Which command is used to push synchronized changes back to your forked repository? -
+git push origin main
